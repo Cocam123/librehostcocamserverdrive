@@ -1,0 +1,19 @@
+{
+    "@context" : "http://schema.org",
+    "version": "0.0.1",
+    "@type" : "Organization",
+    "organizationType" : "Informal collective",
+    "name" : "Cocam'server Drive",
+    "tagLine" : "Providing storage",
+    "homeUrl" : "https://nc.cocamserverguild.com",
+    "logo" : "https://nc.cocamserverguild.com/logo.png",
+    "description": "Providing storage. Get 20 GB for free. There's also Nextcloud talk, Mails, Contacts, Calendar, Decks and many more",
+    "communicationLanguages": ["en", "fr", "nl"],
+    "contactUrl": "https://cocamserverguild.com",
+    "privacyPolicyUrl" : "https://cocamserverguild.com/tos",
+    "termsOfServiceUrl" : "https://cocamserverguild.com/tos",
+    "isServiceProvider" : true,
+    "foundingDate": "2025",
+    "dateCreated": "2025-07-28T19:16:16Z",
+    "dateModified": "2025-07-28T19:16:16Z"
+}
